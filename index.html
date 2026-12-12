@@ -735,57 +735,6 @@
             </section>
 
 
-
-
-            <!--Videos-->
-            <section class="video-wrapper" id="video">
-                <div class="container">
-                    <div class="header-stylediv">
-                        <h6 data-cfg-text="sections.videos.eyebrow">our videos</h6>
-                        <h1 class="page-heading" data-cfg-text="sections.videos.heading">Our Highlights</h1>
-                    </div>
-
-                    <div class="row justify-content-center">
-                        <div class="col-lg-8 col-md-10 col-12">
-                            <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;box-shadow:0 8px 32px rgba(0,0,0,0.4);">
-                                <iframe id="vimeoVideo" src="https://player.vimeo.com/video/1219950934?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;top:0;left:0;width:100%;height:100%;" title="Jyothiraj &amp; Ragil Save The Date Video" data-cfg-attr="src:video.embedUrl;title:video.title"></iframe>
-                                <script src="https://player.vimeo.com/api/player.js"></script>
-                                <script>
-                                    (function () {
-                                        var vimeoPlayer = new Vimeo.Player(document.getElementById('vimeoVideo'));
-                                        var bgAudioEl = document.getElementById('bg-music');
-                                        var volIcon = document.getElementById('volume');
-                                        var pausedForVideo = false;
-
-                                        vimeoPlayer.on('play', function () {
-                                            if (bgAudioEl && !bgAudioEl.paused) {
-                                                pausedForVideo = true;
-                                                bgAudioEl.pause();
-                                                if (volIcon) volIcon.classList.replace('fa-volume-mute', 'fa-volume-up');
-                                            }
-                                        });
-
-                                        function resumeBgMusic() {
-                                            if (pausedForVideo && bgAudioEl) {
-                                                bgAudioEl.play().then(function () {
-                                                    if (volIcon) volIcon.classList.replace('fa-volume-up', 'fa-volume-mute');
-                                                }).catch(function () {});
-                                                pausedForVideo = false;
-                                            }
-                                        }
-
-                                        vimeoPlayer.on('pause', resumeBgMusic);
-                                        vimeoPlayer.on('ended', resumeBgMusic);
-                                    })();
-                                </script>
-                            </div>
-                        </div>
-                    </div>
-
-                </div>
-            </section>
-
-
         </div>
 	
 
