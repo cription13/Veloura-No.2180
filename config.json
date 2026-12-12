@@ -94,6 +94,14 @@
       {
         "src": "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/gallery7.webp",
         "alt": "Save Date"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/b1.webp",
+        "alt": "Background 1"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/b2.webp",
+        "alt": "Background 2"
       }
     ]
   },
@@ -167,7 +175,7 @@
     "fileName": "jyothiraj-ragil-wedding.ics"
   },
   "gallery": {
-    "alt": "Save Date",
+    "alt": "Our Moments",
     "images": [
       "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/gallery1.webp",
       "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/gallery2.webp",
@@ -183,7 +191,8 @@
       "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/gallery12.webp",
       "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/gallery13.webp",
       "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/gallery14.webp",
-      "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/gallery15.webp"
+      "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/gallery15.webp",
+      "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/gallery16.webp"
     ]
   },
   "video": {
