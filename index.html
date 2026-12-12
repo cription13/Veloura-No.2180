@@ -1,0 +1,1165 @@
+<!doctype html>
+<html lang="en">
+
+
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+	<title data-cfg-text="site.title">Jyothiraj Weds Ragil | Wedding Invitation</title>
+	<meta name="description" data-cfg-attr="content:site.description" content="You are lovingly invited to the wedding of Jyothiraj & Ragil A on Sunday, 20 Dec 2026 at St. Mary's Forane Church Auditorium, Alakode." />
+	<meta name="keywords" data-cfg-attr="content:site.keywords" content="Jyothiraj, Ragil, wedding, invitation, wedding invitation, Alakode, Veloura Invite" />
+
+	<!-- Open Graph -->
+	<meta property="og:type" data-cfg-attr="content:site.ogType" content="website" />
+	<meta property="og:title" data-cfg-attr="content:site.ogTitle" content="Jyothiraj Weds Ragil" />
+	<meta property="og:description" data-cfg-attr="content:site.ogDescription" content="You are lovingly invited to join us on our special day  | Wedding: 20 Dec 2026, 10:50 AM - 11:30 AM" />
+	<meta property="og:image" data-cfg-attr="content:site.ogImage" content="https://velourainvite.com/i/jyothiraj-ragil-wedding/img/wedding-invitation.webp" />
+	<meta property="og:image:width" data-cfg-attr="content:site.ogImageWidth" content="4687" />
+	<meta property="og:image:height" data-cfg-attr="content:site.ogImageHeight" content="6249" />
+	<meta property="og:url" data-cfg-attr="content:site.ogUrl" content="https://velourainvite.com/i/jyothiraj-ragil-wedding" />
+	<meta property="og:site_name" data-cfg-attr="content:site.ogSiteName" content="Veloura Invite" />
+
+	<!-- Twitter Card -->
+	<meta name="twitter:card" data-cfg-attr="content:site.twitterCard" content="summary_large_image" />
+	<meta name="twitter:title" data-cfg-attr="content:site.twitterTitle" content="Jyothiraj Weds Ragil" />
+	<meta name="twitter:description" data-cfg-attr="content:site.twitterDescription" content="You are lovingly invited to join us on our special day  | Wedding: 20 Dec 2026, 10:50 AM - 11:30 AM" />
+	<meta name="twitter:image" data-cfg-attr="content:site.twitterImage" content="https://velourainvite.com/i/jyothiraj-ragil-wedding/img/wedding-invitation.webp" />
+
+
+	<link rel="icon" type="image/png" sizes="32x32" href="img/fav-icon.ico">
+
+	<link rel="stylesheet" href="css/bootstrap.min.css">
+	<link rel="stylesheet" href="css/style4e44.css?ver=1.4">
+	<link rel="stylesheet" href="fontawesome/css/all.min.css">
+	<script src="js/jquery.min.js"></script>
+	<script src="js/bootstrap.min.js"></script>
+	<script src="js/jquery.min.js"></script>
+
+	<script src="js/slick.min.js"></script>
+	<link rel="stylesheet" href="css/slick.css">
+
+
+	<script type="text/javascript">
+		jQuery("document").ready(function ($) {
+
+			$(document).on('click', 'a[href^="#"]', function (e) {
+				var id = $(this).attr('href');
+
+				var $id = $(id);
+				if ($id.length === 0) {
+					return;
+				}
+
+				e.preventDefault();
+
+				var pos = $id.offset().top;
+
+				$('body, html').animate({ scrollTop: pos });
+			});
+			var $root = $('html, body');
+
+
+		});
+	</script>
+
+
+<!--CONFIG-->
+<script src="config.js"></script>
+
+<script>
+    (function () {
+        const second = 1000,
+            minute = second * 60,
+            hour = minute * 60,
+            day = hour * 24;
+
+        let timer = null;
+
+        function configDate() {
+            const cfg = (window.INVITATION_CONFIG && window.INVITATION_CONFIG.countdown) || {};
+            return {
+                month: String(cfg.month || "12").padStart(2, "0"),
+                day: String(cfg.day || "20").padStart(2, "0"),
+                year: cfg.year ? String(cfg.year) : null,
+                time: cfg.time ? String(cfg.time) : "00:00"
+            };
+        }
+
+        function startCountdown() {
+            const target = configDate();
+            let today = new Date(), yyyy = today.getFullYear(), nextYear = yyyy + 1;
+            let birthday = target.month + "/" + target.day + "/" + (target.year || yyyy);
+
+            if (!target.year) {
+                const dd = String(today.getDate()).padStart(2, "0"),
+                      mm = String(today.getMonth() + 1).padStart(2, "0");
+                today = mm + "/" + dd + "/" + yyyy;
+                if (today > birthday) birthday = target.month + "/" + target.day + "/" + nextYear;
+            }
+
+            const countDown2 = new Date(birthday + " " + target.time).getTime();
+            if (timer) clearInterval(timer);
+
+            timer = setInterval(function () {
+                if (!document.getElementById("days2")) return;
+
+                const now2 = new Date().getTime(),
+                    distance2 = countDown2 - now2;
+
+                document.getElementById("days2").innerText = Math.floor(distance2 / (day));
+                document.getElementById("hours2").innerText = Math.floor((distance2 % (day)) / (hour));
+                document.getElementById("minutes2").innerText = Math.floor((distance2 % (hour)) / (minute));
+                document.getElementById("seconds2").innerText = Math.floor((distance2 % (minute)) / second);
+
+                if (distance2 < 0) {
+                    document.getElementById("countdown2").style.display = "none";
+                    clearInterval(timer);
+                    timer = null;
+                }
+            }, 1000);
+        }
+
+        window.__startCountdown = startCountdown;
+        document.addEventListener("invitation:config", startCountdown);
+        startCountdown();
+    }());
+</script>
+
+	<script>
+		jQuery("document").ready(function ($) {
+			$('.menu-btn').click(function () {
+				$('.sidemenubar').toggleClass('videsidebar');
+				$('#searchic').toggleClass('fa-bars fa-times');
+			});
+
+			$('.nav-link').click(function () {
+				$('.sidemenubar').toggleClass('videsidebar');
+				$('#searchic').toggleClass('fa-bars fa-times');
+			});
+
+			var bgAudio = document.getElementById('bg-music');
+			$('.volume-btn').click(function () {
+				if (bgAudio.paused) {
+					var playPromise = bgAudio.play();
+					if (playPromise !== undefined) {
+						playPromise.then(function () {
+							$('#volume').removeClass('fa-volume-up').addClass('fa-volume-mute');
+						}).catch(function (err) {
+							console.error('Audio play failed:', err);
+						});
+					} else {
+						$('#volume').removeClass('fa-volume-up').addClass('fa-volume-mute');
+					}
+				} else {
+					bgAudio.pause();
+					$('#volume').removeClass('fa-volume-mute').addClass('fa-volume-up');
+				}
+			});
+		});
+	</script>
+
+
+
+
+
+
+	
+
+
+
+
+	<link rel="stylesheet" type="text/css" href="assets/styles/style.css">
+	<link rel="stylesheet" type="text/css" href="photobox.css">
+	<script src="photobox.js"></script>
+
+<style>
+  :root {
+    --accent: #e01f34;
+    --accent-rgb: 224,31,52;
+    --accent-hover: #ff2d45;
+    --accent-deep-rgb: 207,10,10;
+    --accent-soft-rgb: 220,38,38;
+    --overlay-bg-image: url('img/couple/gallery2.webp');
+  }
+  /* ── Red & Black theme overrides for hardcoded colours ── */
+.greetings-wrapper-div .greetings-item {
+    border-bottom-color: var(--accent);
+  }
+  .scrollingtext-wrap .text span {
+    color: transparent;
+    -webkit-text-stroke: 1.5px var(--accent);
+  }
+  .bigday-wrapper .bigday-item-con p { color: #111; }
+  .bigday-wrapper .bigday-item-con h4 { color: #0d0d0d; }
+  .banner-captions-div { background: rgba(0,0,0,.45); padding-bottom: 165px; }
+  .banner-carousel .carousel-item img { height: 100dvh; }
+  .theme-eight #countdown2 ul li {
+    background: rgba(var(--accent-soft-rgb), 0.15);
+  }
+  .theme-eight #countdown2 ul li span,
+  .theme-eight #countdown2 ul li h6 {
+    color: #fff;
+  }
+  .theme-eight .sidemenubar button { background: var(--accent); }
+  .theme-eight .footer-credits a:hover { color: var(--accent); }
+</style>
+
+	<style>
+		@font-face {
+			font-family: 'Sacramento';
+			font-style: normal;
+			font-weight: 400;
+			font-display: swap;
+			src: url('fonts/sacramento/Sacramento-Regular.woff2') format('woff2');
+			unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+				U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+				U+2212, U+2215, U+FEFF, U+FFFD;
+		}
+		@font-face {
+			font-family: 'Sacramento';
+			font-style: normal;
+			font-weight: 400;
+			font-display: swap;
+			src: url('fonts/sacramento/Sacramento-LatinExt.woff2') format('woff2');
+			unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF,
+				U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+		}
+	</style>
+
+	<link rel="preconnect" href="https://fonts.googleapis.com/">
+	<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Sacramento&amp;display=swap" rel="stylesheet">
+
+
+
+</head>
+
+<body id="home" class="theme-eight">
+
+	<audio id="bg-music" src="song/love-wedding.mp3" loop preload="auto" data-cfg-attr="src:music.src"></audio>
+
+	<!-- Invitation Overlay -->
+	<div id="invite-overlay" style="position:fixed;inset:0;z-index:1039;background:linear-gradient(160deg,rgba(13,13,13,0.88) 0%,rgba(26,0,0,0.85) 60%,rgba(42,0,0,0.88) 100%),var(--overlay-bg-image) center/cover no-repeat;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:28px 20px;overflow-y:auto;opacity:1;transition:opacity 0.7s ease, transform 0.7s ease;">
+
+		<!-- Logo -->
+		<img src="img/couplelogo.webp" alt="Jyothiraj & Ragil" style="width:100px;height:auto;margin-bottom:16px;" data-cfg-attr="src:couple.logo;alt:couple.logoAlt">
+
+		<!-- You Are Invited header -->
+		<div style="width:50px;height:1px;background:var(--accent);margin-bottom:12px;"></div>
+		<p style="color:var(--accent);font-size:11px;letter-spacing:4px;text-transform:uppercase;margin:0 0 4px;" data-cfg-text="overlay.heading">You Are Invited</p>
+		<div style="width:50px;height:1px;background:var(--accent);margin-bottom:24px;"></div>
+
+		<!-- Bride & Groom photos with names -->
+		<div style="display:flex;flex-direction:row-reverse;align-items:flex-start;justify-content:center;gap:28px;margin-bottom:24px;">
+			<div style="display:flex;flex-direction:column;align-items:center;gap:10px;">
+				<div style="width:100px;height:100px;border-radius:50%;overflow:hidden;border:2px solid var(--accent);">
+					<img src="img/couple/bride.webp" alt="Jyothiraj" style="width:100%;height:100%;object-fit:cover;" data-cfg-attr="src:couple.bride.photo;alt:couple.bride.photoAlt">
+				</div>
+				<p style="font-family:'Sacramento',cursive;color:#fff;font-size:26px;margin:0;text-align:center;" data-cfg-text="couple.bride.name">Jyothiraj</p>
+				<p style="color:rgba(255,255,255,0.4);font-size:11px;letter-spacing:1px;margin:0;text-transform:uppercase;" data-cfg-text="couple.bride.role">Bride</p>
+			</div>
+			<div style="color:var(--accent);font-size:22px;margin-top:38px;">&hearts;</div>
+			<div style="display:flex;flex-direction:column;align-items:center;gap:10px;">
+				<div style="width:100px;height:100px;border-radius:50%;overflow:hidden;border:2px solid var(--accent);">
+					<img src="img/couple/groom.webp" alt="Ragil" style="width:100%;height:100%;object-fit:cover;" data-cfg-attr="src:couple.groom.photo;alt:couple.groom.photoAlt">
+				</div>
+				<p style="font-family:'Sacramento',cursive;color:#fff;font-size:26px;margin:0;text-align:center;" data-cfg-text="couple.groom.name">Ragil A</p>
+				<p style="color:rgba(255,255,255,0.4);font-size:11px;letter-spacing:1px;margin:0;text-transform:uppercase;" data-cfg-text="couple.groom.role">Groom</p>
+			</div>
+		</div>
+
+		<!-- Event details -->
+		<div style="background:rgba(255,255,255,0.05);border:1px solid rgba(var(--accent-deep-rgb),0.3);border-radius:12px;padding:18px 28px;text-align:center;margin-bottom:24px;max-width:320px;width:100%;">
+			<p style="color:var(--accent);font-size:11px;letter-spacing:2px;text-transform:uppercase;margin:0 0 10px;" data-cfg-text="overlay.eventLabel">Wedding Ceremony</p>
+			<p style="color:#fff;font-size:16px;font-weight:600;margin:0 0 4px;" data-cfg-text="overlay.dateText">Sunday, 20 Dec 2026</p>
+			<p style="color:rgba(255,255,255,0.6);font-size:13px;margin:0 0 12px;" data-cfg-text="overlay.timeText">10:50 AM &ndash; 11:30 AM</p>
+			<div style="width:30px;height:1px;background:rgba(var(--accent-deep-rgb),0.4);margin:0 auto 12px;"></div>
+			<p style="color:rgba(255,255,255,0.5);font-size:12px;margin:0;line-height:1.6;" data-cfg-html="overlay.venueHtml">St. Mary's Forane Church Auditorium<br>Alakode</p>
+		</div>
+
+		<!-- View Invitation button -->
+		<button id="overlay-view-btn" class="invite-cta-btn" style="width:100%;max-width:280px;background:var(--accent);color:#fff;border:none;padding:14px 0;border-radius:8px;font-size:14px;font-weight:600;letter-spacing:1.5px;cursor:pointer;text-transform:uppercase;" data-cfg-text="overlay.buttonText">View Invitation</button>
+
+	</div>
+
+	<style>
+		@keyframes invitePulseGlow {
+			0%, 100% { box-shadow: 0 0 0 0 rgba(var(--accent-rgb),0.55); }
+			50%      { box-shadow: 0 0 0 12px rgba(var(--accent-rgb),0); }
+		}
+		@keyframes inviteFadeUp {
+			from { opacity: 0; transform: translateY(16px); }
+			to   { opacity: 1; transform: translateY(0); }
+		}
+		.invite-cta-btn {
+			position: relative;
+			animation: invitePulseGlow 2.2s ease-out infinite, inviteFadeUp 0.6s ease-out 0.3s both;
+			transition: transform 0.2s ease, background 0.2s ease;
+		}
+		.invite-cta-btn:hover {
+			background: var(--accent-hover) !important;
+			transform: translateY(-2px) scale(1.03);
+		}
+		.invite-cta-btn:active {
+			transform: translateY(0) scale(0.97);
+			animation-play-state: paused;
+		}
+	</style>
+
+
+    <!--
+    <div class="intro-wrapper">
+        <video id="introVideo" src="Video/intro.mp4"></video>
+        <button class="start-btn" id="startBtn">
+            <h2>A <span>&</span> S</h2>
+        </button>
+        <div class="tap-text">Tap to Enter</div>
+    </div>
+
+    <script>
+        const video = document.getElementById("introVideo");
+        const btn = document.getElementById("startBtn");
+        const intro = document.querySelector(".intro-wrapper");
+
+        btn.addEventListener("click", () => {
+            video.play();
+            btn.style.display = "none";
+        });
+
+        video.addEventListener("ended", () => {
+            intro.style.opacity = "0";
+
+            setTimeout(() => {
+                intro.style.display = "none";
+            }, 600);
+        });
+    </script>
+
+    -->
+
+
+
+	<a href="#" class="whatsapp-sharebtn" id="whatsapp-share" title="Share on WhatsApp">
+  		<i class="fab fa-whatsapp"></i>
+	</a>
+	<script>
+		document.getElementById('whatsapp-share').addEventListener('click', function(e) {
+			e.preventDefault();
+			var fallback =
+				"💍 *Jyothiraj Weds Ragil* 💍\n\n" +
+				" You are lovingly invited to join us on our special day.\n\n" +
+				"🥂 *Snehavirunnu:*\n📅 Saturday, 19 Dec 2026\n📍 Kalathil House, Eruvatti\n\n" +
+				"🎊 *Wedding:*\n📅 Sunday, 20 Dec 2026\n🕙 10.50 AM to 11.30 AM\n📍 St. Mary's Forane Church Auditorium, Alakode\n\n" +
+				"🔗 *View Invitation:*\n" +
+				"{url}\n\n" +
+				"💐 With love & gratitude";
+			var template = window.INVITATION_TEXT('share.whatsappMessage', '') || fallback;
+			var message = template.split('{url}').join(window.location.href);
+			window.open('https://api.whatsapp.com/send?text=' + encodeURIComponent(message), '_blank');
+		});
+	</script>
+
+	<div class="header-topfixed">
+		<button aria-label="Menu" class="menu-btn"><i id="searchic" class="fas fa-bars"></i></button>
+		<button aria-label="Volume" class="volume-btn"><i class="fas fa-volume-up" id="volume"></i></button>
+	</div>
+
+	<div class="sidemenubar">
+		<ul class="nav-bar-con">
+			<li><a class="nav-link js-scroll-trigger" href="#home" data-cfg-text="nav.home">Home</a></li>
+			<li><a class="nav-link js-scroll-trigger" href="#happycouples" data-cfg-text="nav.happyCouples">Happy Couples</a></li>
+            <li><a class="nav-link js-scroll-trigger" href="#whenandwhere" data-cfg-text="nav.whenAndWhere">When & Where</a></li>
+            <!-- <li><a class="nav-link js-scroll-trigger" href="#greetings">Greetings</a></li> -->
+			<li><a class="nav-link js-scroll-trigger" href="#gallery" data-cfg-text="nav.gallery">Gallery</a></li>
+			<li><a class="nav-link js-scroll-trigger" href="#video" data-cfg-text="nav.video">Video</a></li>
+            <li><a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#sendwish-modal" data-cfg-text="nav.sendWish">Send Wish</a></li>
+			<li><a class="nav-link" href="#" data-cfg-text="nav.liveStreaming">Live Streaming</a></li>
+		</ul>
+	</div>
+
+	
+
+
+	<div class="modal fade" id="greetings-modal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel"
+		aria-hidden="true">
+		<div class="modal-dialog modal-dialog-centered" role="document">
+			<div class="modal-content sendgreetings-wrap">
+
+				<div class="modal-body">
+					<button aria-label="Close" type="button" class="close" data-bs-dismiss="modal" aria-bs-label="Close">
+						<i class="fas fa-times"></i>
+					</button>
+					<h5 data-cfg-text="buttons.sendGreetings">Send Greetings</h5>
+
+					<div id="wish-success" style="display:none;text-align:center;padding:16px 0 8px;">
+						<div style="font-size:36px;margin-bottom:8px;"></div>
+						<p id="wish-success-msg" style="font-size:14px;font-weight:600;margin:0;"></p>
+					</div>
+					<div id="wish-error" style="display:none;font-size:13px;color:var(--accent);margin-bottom:10px;text-align:center;"></div>
+
+					<form id="wish-form">
+						<input type="text" id="wish-name" placeholder="Your Name *" data-cfg-attr="placeholder:forms.namePlaceholder">
+						<input type="email" id="wish-email" placeholder="Your Email (optional)" data-cfg-attr="placeholder:forms.emailPlaceholder">
+						<textarea id="wish-message" cols="30" rows="5" placeholder="Write your heartfelt message..." data-cfg-attr="placeholder:forms.greetingsMessagePlaceholder"></textarea>
+						<button type="submit" id="wish-btn" aria-label="Submit" class="sendbtn" disabled style="opacity:.5;cursor:not-allowed;pointer-events:none;" data-cfg-text="buttons.sendGreeting">Send Greeting</button>
+					</form>
+				</div>
+
+			</div>
+		</div>
+	</div>
+
+
+
+	
+
+
+
+
+
+	
+		<section id="home" class="happycouples-wrapper banner-carousel">
+
+			<div class="banner-captions-div">
+                <span>
+                    <div class="banner-cap">
+                    <img src="img/couplelogo.webp" alt="Jyothiraj & Jyothiraj" style="width:120px;height:auto;margin-bottom:14px;" data-cfg-attr="src:couple.logo;alt:couple.logoAlt">
+                    <h6 data-cfg-text="couple.heroSubtitle">we are getting married</h6>
+                    <h1 data-cfg-text="couple.names">Ragil & Jyothiraj</h1>
+                    </div>
+
+                    <div class="row justify-content-center">
+                        <div class="col-xl-6 col-lg-8">
+                            <div id="countdown2">
+								<ul>
+									<li><span id="days2"></span><h6 data-cfg-text="countdown.labels.days">Days</h6></li>
+									<li><span id="hours2"></span><h6 data-cfg-text="countdown.labels.hours">Hours</h6></li>
+									<li><span id="minutes2"></span><h6 data-cfg-text="countdown.labels.minutes">Minutes</h6></li>
+									<li><span id="seconds2"></span><h6 data-cfg-text="countdown.labels.seconds">Seconds</h6></li>
+								</ul>
+							</div>
+                        </div>
+                    </div>
+                </span>
+            </div>
+
+
+			<div id="carouselExampleControls" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-ride="carousel" data-bs-interval="4000" data-bs-pause="false">
+				<div class="carousel-inner">
+					<div class="carousel-item active">
+                        <div class="d-none d-sm-block">
+                            <img src="img/couple/gallery1.webp" alt="Save Date" data-cfg-attr="src:hero.slides.0.src;alt:hero.slides.0.alt">
+                        </div>
+                        <div class="d-block d-sm-none">
+                            <img src="img/couple/gallery1.webp" alt="Save Date" data-cfg-attr="src:hero.slides.0.src;alt:hero.slides.0.alt">
+                        </div>
+
+					</div>
+                    <div class="carousel-item">
+                        <div class="d-none d-sm-block">
+                            <img src="img/couple/gallery7.webp" alt="Save Date" data-cfg-attr="src:hero.slides.1.src;alt:hero.slides.1.alt">
+                        </div>
+                        <div class="d-block d-sm-none">
+                            <img src="img/couple/gallery7.webp" alt="Save Date" data-cfg-attr="src:hero.slides.1.src;alt:hero.slides.1.alt">
+                        </div>
+					</div>
+				</div>
+			</div>
+
+
+            <a href="#happycouples" class="scrollbar-icon"></a>
+		</section>
+
+
+
+
+        <div class="section-wrapper-div">
+            <section class="event-details-section" id="happycouples">
+                <div class="container">
+
+                <div class="header-stylediv">
+                    <h6 data-cfg-text="sections.couples.eyebrow">happy couples</h6>
+                    <h1 class="page-heading" data-cfg-text="sections.couples.heading">Moments of Love</h1>
+                </div>
+
+                    
+                <div class="row justify-content-center happycouple-row">
+                    <div class="col-lg-5 pe-xl-5 ps-lg-5">
+                        <div class="propic"><img src="img/couple/bride.webp" alt="Jyothiraj" data-cfg-attr="src:couple.bride.photo;alt:couple.bride.photoAlt"></div>
+                        <h4 data-cfg-text="couple.bride.fullName">Jyothiraj</h4>
+                        <p data-cfg-text="couple.bride.family">Beloved daughter of Late Mr. Rajan & Mrs. Rajani, "Machini Veettil", Alakode, Poovachal.</p>
+                        <!-- <ul class="socialmedia-icons">
+                            <li><a href="#" class="fb" target="_blank"><i class="fab fa-facebook-f"></i></a></li>
+                            <li><a href="#" class="li" target="_blank"><i class="fab fa-linkedin-in"></i></a></li>
+                            <li><a href="#" class="tw" target="_blank"><i class="fa-brands fa-x-twitter"></i></a></li>
+                            <li><a href="#" class="in" target="_blank"><i class="fab fa-instagram"></i></a></li>
+                            <li><a href="#" class="em" target="_blank"><i class="fa-regular fa-envelope"></i></a></li>
+                        </ul> -->
+                    </div>
+                    <div class="col-lg-2">
+                        <img src="img/cakeicon-middle.svg" alt="Cake">
+                    </div>
+                    <div class="col-lg-5 ps-xl-5 pe-lg-5">
+                        <div class="propic"><img src="img/couple/groom.webp" alt="Ragil" data-cfg-attr="src:couple.groom.photo;alt:couple.groom.photoAlt"></div>
+                        <h4 data-cfg-text="couple.groom.fullName">Ragil A</h4>
+                        <p data-cfg-text="couple.groom.family">Beloved son of Mr. Ramesan M.K & Mrs. Reena A, "Kalathil House", Eruvatti.</p>
+                        <!-- <ul class="socialmedia-icons">
+                            <li><a href="#" class="fb" target="_blank"><i class="fab fa-facebook-f"></i></a></li>
+                            <li><a href="#" class="li" target="_blank"><i class="fab fa-linkedin-in"></i></a></li>
+                            <li><a href="#" class="tw" target="_blank"><i class="fa-brands fa-x-twitter"></i></a></li>
+                            <li><a href="#" class="in" target="_blank"><i class="fab fa-instagram"></i></a></li>
+                            <li><a href="#" class="em" target="_blank"><i class="fa-regular fa-envelope"></i></a></li>
+                        </ul> -->
+                    </div>
+                </div>
+
+                <div class="row justify-content-center">
+                    <div class="col-lg-2"><a href="#" class="rsvp-btn" data-bs-toggle="modal" data-bs-target="#sendwish-modal" data-cfg-text="buttons.sendWish">Send Wish</a></div>
+                </div>
+
+                </div>
+
+                <div class="scrollingtext-wrap">
+                    <div class="text" data-cfg-marquee="couple.marquee">
+                        <span>Wedding Celebration <img src="img/couple/marquee/marquee1.webp" alt=""></span>
+                        <span>Joyful Union <img src="img/couple/marquee/marquee2.webp" alt=""></span>
+                        <span>Jyothiraj  <font>&hearts;</font>  Ragil <img src="img/couple/marquee/marquee1.webp" alt=""></span>
+                        <span>With Love & Blessings <img src="img/couple/marquee/marquee2.webp" alt=""></span>
+                    </div>
+                    <div class="text" data-cfg-marquee="couple.marquee">
+                        <span>Wedding Celebration <img src="img/couple/marquee/marquee1.webp" alt=""></span>
+                        <span>Joyful Union <img src="img/couple/marquee/marquee2.webp" alt=""></span>
+                        <span>Jyothiraj  <font>&hearts;</font>  Ragil <img src="img/couple/marquee/marquee1.webp" alt=""></span>
+                        <span>With Love & Blessings <img src="img/couple/marquee/marquee2.webp" alt=""></span>
+                    </div>
+                </div>
+
+
+
+            </section>	
+
+
+            
+            <section class="bigday-wrapper">
+                <a id="whenandwhere"></a>
+                <div class="container">
+                    <div class="header-stylediv">
+                        <h6 data-cfg-text="sections.events.eyebrow">when & where</h6>
+                        <h1 class="page-heading" data-cfg-text="sections.events.heading">The Big Day</h1>
+                    </div>
+
+                    <div class="row justify-content-center">
+                        <div class="col-xl-6 col-lg-6 col-12">
+                            <div class="bigday-item-con">
+                                <div class="bigday-image"><img src="img/event-feast.webp" alt="Pre-wedding feast" data-cfg-attr="src:events.0.image;alt:events.0.imageAlt"></div>
+                                <h4 data-cfg-text="events.0.title">Snehavirunnu (Pre-Wedding Feast)</h4>
+                                <p data-cfg-event="events.0"><b>Saturday, 19 Dec 2026 (the day before the wedding)</b> <br>
+                                Kalathil House, Eruvatti <br>
+                                <i class="fas fa-phone"></i> <span style="color:#000;">+91 99469 52846</span></p>
+                                <a href="https://www.google.com/maps/search/?api=1&query=Kalathil+House+Eruvatti" class="white-btn" target="_blank" data-cfg-attr="href:events.0.mapUrl" data-cfg-text="events.0.mapLabel">View Location</a>
+                            </div>
+                        </div>
+                        <div class="col-xl-6 col-lg-6 col-12">
+                            <div class="bigday-item-con">
+                                <div class="bigday-image"><img src="img/event-wedding.webp" alt="Wedding Ceremony" data-cfg-attr="src:events.1.image;alt:events.1.imageAlt"></div>
+                                <h4 data-cfg-text="events.1.title">Wedding Ceremony</h4>
+                                <p data-cfg-event="events.1"><b>Sunday, 20 Dec 2026, 10:50 AM - 11:30 AM</b> <br>
+                                St. Mary's Forane Church Auditorium, <br>
+                                Alakode <br>
+                                <i class="fas fa-phone"></i> <span style="color:#000;">+91 99469 52846</span></p>
+                                <a href="https://share.google/IZHbhqBnZjGjlUeVy" class="white-btn" target="_blank" data-cfg-attr="href:events.1.mapUrl" data-cfg-text="events.1.mapLabel">View Location</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="row justify-content-center">
+                        <div class="col-xl-3 col-lg-4 col-md-5 cal-dropdown-wrap">
+                            <a href="#" class="white-btn" id="calendarBtn" onclick="toggleCalendarMenu(event)">
+                                <i class="fa-regular fa-calendar-days"></i> <span data-cfg-text="calendar.buttonLabel">Add to Calendar</span>
+                            </a>
+                            <div class="cal-dropdown" id="calendarMenu">
+                                <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Jyothiraj+%26+Ragil+%E2%80%93+Wedding+Ceremony&dates=20261220T105000%2F20261220T113000&details=You+are+cordially+invited+to+the+wedding+of+Jyothiraj+%26+Ragil+A%0A10%3A50+AM+%E2%80%93+11%3A30+AM&location=St.+Mary%27s+Forane+Church+Auditorium%2C+Alakode" target="_blank">
+                                    <i class="fab fa-google"></i> <span data-cfg-text="calendar.googleLabel">Google Calendar</span>
+                                </a>
+                                <a href="#" onclick="downloadICS(event)">
+                                    <i class="fas fa-download"></i> <span data-cfg-text="calendar.icsLabel">Apple / Outlook (.ics)</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <style>
+                        .cal-dropdown-wrap { position: relative; text-align: center; margin-top: 30px; }
+                        .cal-dropdown { display: none; position: absolute; left: 50%; transform: translateX(-50%); background: #fff; border: 1px solid #ddd; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,0.12); z-index: 999; min-width: 200px; overflow: hidden; }
+                        .cal-dropdown a { display: flex; align-items: center; gap: 10px; padding: 12px 18px; color: #333; text-decoration: none; font-size: 14px; transition: background 0.2s; }
+                        .cal-dropdown a:hover { background: #f5f5f5; }
+                        .cal-dropdown.open { display: block; }
+                    </style>
+
+                    <script>
+                        function toggleCalendarMenu(e) {
+                            e.preventDefault();
+                            document.getElementById('calendarMenu').classList.toggle('open');
+                        }
+                        document.addEventListener('click', function(e) {
+                            if (!e.target.closest('.cal-dropdown-wrap')) {
+                                var menu = document.getElementById('calendarMenu');
+                                if (menu) menu.classList.remove('open');
+                            }
+                        });
+                        function downloadICS(e) {
+                            e.preventDefault();
+                            var ics = [
+                                'BEGIN:VCALENDAR',
+                                'VERSION:2.0',
+                                'PRODID:-//VelouraInvite//Wedding//EN',
+                                'BEGIN:VEVENT',
+                                'UID:wedding-jyothiraj-ragil-2026@velourainvite',
+                                'DTSTART;TZID=Asia/Kolkata:20261220T105000',
+                                'DTEND;TZID=Asia/Kolkata:20261220T113000',
+                                'SUMMARY:Jyothiraj & Ragil – Wedding Ceremony',
+                                'LOCATION:St. Mary\'s Forane Church Auditorium\\, Alakode',
+                                'DESCRIPTION:You are cordially invited to the wedding of Jyothiraj & Ragil A\\n10:50 AM – 11:30 AM',
+                                'END:VEVENT',
+                                'END:VCALENDAR'
+                            ].join('\r\n');
+                            var blob = new Blob([ics], { type: 'text/calendar;charset=utf-8' });
+                            var url = URL.createObjectURL(blob);
+                            var a = document.createElement('a');
+                            a.href = url;
+                            a.download = 'jyothiraj-ragil-wedding.ics';
+                            a.click();
+                            URL.revokeObjectURL(url);
+                        }
+                    </script>
+
+                </div>
+            </section>
+
+            <section class="bigdaybottom-wrapper">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-4 col-md-4 col-4">
+                            <a href="#" id="invitation-open-btn" data-aos="fade-up">
+                                <span><img src="img/invitation-card.webp" alt="" data-cfg-attr="src:icons.invitationCard"></span>
+                                <h6 data-cfg-text="icons.invitationCardLabel">Invitation Card</h6>
+                            </a>
+                        </div>
+                        <div class="col-lg-4 col-md-4 col-4">
+                            <a href="#" aria-bs-label="Invitation Card" data-bs-toggle="modal" data-bs-target="#greetings-modal" data-aos="fade-up">
+                                <span><img src="img/send-greetings-icon.webp" alt="" data-cfg-attr="src:icons.sendGreetings"></span>
+                                <h6 data-cfg-text="icons.sendGreetingsLabel">Send Greetings</h6>
+                            </a>
+                        </div>
+                        <div class="col-lg-4 col-md-4 col-4">
+                            <a href="#" data-bs-toggle="modal" data-bs-target="#share-modal">
+                                <span><img src="img/share-icon.svg" alt="" data-cfg-attr="src:icons.share"></span>
+                                <h6 data-cfg-text="icons.shareLabel">Share</h6>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+
+
+            <section class="greetings-wrappper" id="greetings" style="display:none;">
+
+
+                <div class="container">
+                    <div class="header-stylediv">
+                        <h6 data-cfg-text="sections.greetings.eyebrow">greetings</h6>
+                        <h1 class="page-heading" data-cfg-text="sections.greetings.heading">Love & Blessings</h1>
+                    </div>
+
+                    <div class="greetings-wrapper-div" id="greetings-section">
+                        <div class="greetings-scroll" id="greetings-scroll"></div>
+                    </div>
+                </div>
+            </section>
+
+
+
+
+            <!--Gallery-->
+            <section class="gallery-wrapper" id="gallery">
+                <div class="container">
+                    <div class="header-stylediv">
+                        <h6 data-cfg-text="sections.gallery.eyebrow">Gallery</h6>
+                        <h1 class="page-heading" data-cfg-text="sections.gallery.heading">Our Moments</h1>
+                    </div>
+
+                    <article id="content">
+                        <div class="wrapper">
+                            <ul class="gallery row" data-cfg-gallery="gallery">
+                                <div class="col-lg-3 col-md-3 col-sm-4 col-6"><a class='thumb not-active' data-cfg-attr="href:gallery.images.0"
+                                        href='img/couple/gallery1.webp'><i class="fas fa-search"></i>
+                                        <img src='img/couple/gallery1.webp' alt="Save Date"  data-cfg-attr="src:gallery.images.0;alt:gallery.alt"/></a></div>
+                                <div class="col-lg-3 col-md-3 col-sm-4 col-6"><a class='thumb not-active' data-cfg-attr="href:gallery.images.1"
+                                        href='img/couple/gallery2.webp'><i class="fas fa-search"></i>
+                                        <img src='img/couple/gallery2.webp' alt="Save Date"  data-cfg-attr="src:gallery.images.1;alt:gallery.alt"/></a></div>
+                                <div class="col-lg-3 col-md-3 col-sm-4 col-6"><a class='thumb not-active' data-cfg-attr="href:gallery.images.2"
+                                        href='img/couple/gallery3.webp'><i class="fas fa-search"></i>
+                                        <img src='img/couple/gallery3.webp' alt="Save Date"  data-cfg-attr="src:gallery.images.2;alt:gallery.alt"/></a></div>
+                                <div class="col-lg-3 col-md-3 col-sm-4 col-6"><a class='thumb not-active' data-cfg-attr="href:gallery.images.3"
+                                        href='img/couple/gallery4.webp'><i class="fas fa-search"></i>
+                                        <img src='img/couple/gallery4.webp' alt="Save Date"  data-cfg-attr="src:gallery.images.3;alt:gallery.alt"/></a></div>
+                                <div class="col-lg-3 col-md-3 col-sm-4 col-6"><a class='thumb not-active' data-cfg-attr="href:gallery.images.4"
+                                        href='img/couple/gallery5.webp'><i class="fas fa-search"></i>
+                                        <img src='img/couple/gallery5.webp' alt="Save Date"  data-cfg-attr="src:gallery.images.4;alt:gallery.alt"/></a></div>
+                                <div class="col-lg-3 col-md-3 col-sm-4 col-6"><a class='thumb not-active' data-cfg-attr="href:gallery.images.5"
+                                        href='img/couple/gallery6.webp'><i class="fas fa-search"></i>
+                                        <img src='img/couple/gallery6.webp' alt="Save Date"  data-cfg-attr="src:gallery.images.5;alt:gallery.alt"/></a></div>
+                                <div class="col-lg-3 col-md-3 col-sm-4 col-6"><a class='thumb not-active' data-cfg-attr="href:gallery.images.6"
+                                        href='img/couple/gallery7.webp'><i class="fas fa-search"></i>
+                                        <img src='img/couple/gallery7.webp' alt="Save Date"  data-cfg-attr="src:gallery.images.6;alt:gallery.alt"/></a></div>
+                                <div class="col-lg-3 col-md-3 col-sm-4 col-6"><a class='thumb not-active' data-cfg-attr="href:gallery.images.7"
+                                        href='img/couple/gallery8.webp'><i class="fas fa-search"></i>
+                                        <img src='img/couple/gallery8.webp' alt="Save Date"  data-cfg-attr="src:gallery.images.7;alt:gallery.alt"/></a></div>   
+                            </ul>
+                        </div>
+                    </article>
+                    <script type="text/javascript">
+                        (function () {
+                            function initPhotobox() {
+                                $('.gallery a').photobox();
+                            }
+                            if (window.__invitationConfigReady && window.__invitationConfigReady.then) {
+                                window.__invitationConfigReady.then(initPhotobox);
+                            } else {
+                                $(initPhotobox);
+                            }
+                        })();
+                    </script>
+                </div>
+            </section>
+
+
+
+
+            <!--Videos-->
+            <section class="video-wrapper" id="video">
+                <div class="container">
+                    <div class="header-stylediv">
+                        <h6 data-cfg-text="sections.videos.eyebrow">our videos</h6>
+                        <h1 class="page-heading" data-cfg-text="sections.videos.heading">Our Highlights</h1>
+                    </div>
+
+                    <div class="row justify-content-center">
+                        <div class="col-lg-8 col-md-10 col-12">
+                            <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;box-shadow:0 8px 32px rgba(0,0,0,0.4);">
+                                <iframe id="vimeoVideo" src="https://player.vimeo.com/video/1219950934?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;top:0;left:0;width:100%;height:100%;" title="Jyothiraj &amp; Ragil Save The Date Video" data-cfg-attr="src:video.embedUrl;title:video.title"></iframe>
+                                <script src="https://player.vimeo.com/api/player.js"></script>
+                                <script>
+                                    (function () {
+                                        var vimeoPlayer = new Vimeo.Player(document.getElementById('vimeoVideo'));
+                                        var bgAudioEl = document.getElementById('bg-music');
+                                        var volIcon = document.getElementById('volume');
+                                        var pausedForVideo = false;
+
+                                        vimeoPlayer.on('play', function () {
+                                            if (bgAudioEl && !bgAudioEl.paused) {
+                                                pausedForVideo = true;
+                                                bgAudioEl.pause();
+                                                if (volIcon) volIcon.classList.replace('fa-volume-mute', 'fa-volume-up');
+                                            }
+                                        });
+
+                                        function resumeBgMusic() {
+                                            if (pausedForVideo && bgAudioEl) {
+                                                bgAudioEl.play().then(function () {
+                                                    if (volIcon) volIcon.classList.replace('fa-volume-up', 'fa-volume-mute');
+                                                }).catch(function () {});
+                                                pausedForVideo = false;
+                                            }
+                                        }
+
+                                        vimeoPlayer.on('pause', resumeBgMusic);
+                                        vimeoPlayer.on('ended', resumeBgMusic);
+                                    })();
+                                </script>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+
+        </div>
+	
+
+                <div class="scrollingtext-wrap footerscroll-section">
+                    <div class="text" data-cfg-marquee="footer.marquee">
+                        <span>Wedding <img src="img/couple/marquee/marquee1.webp" alt=""></span>
+                        <span>Love <img src="img/couple/marquee/marquee2.webp" alt=""></span>
+                        <span>Happiness <img src="img/couple/marquee/marquee1.webp" alt=""></span>
+                        <span>Forever <img src="img/couple/marquee/marquee2.webp" alt=""></span>
+                        <span>Memories <img src="img/couple/marquee/marquee1.webp" alt=""></span>
+                    </div>
+                    <div class="text" data-cfg-marquee="footer.marquee">
+                        <span>Wedding <img src="img/couple/marquee/marquee1.webp" alt=""></span>
+                        <span>Love <img src="img/couple/marquee/marquee2.webp" alt=""></span>
+                        <span>Happiness <img src="img/couple/marquee/marquee1.webp" alt=""></span>
+                        <span>Forever <img src="img/couple/marquee/marquee2.webp" alt=""></span>
+                        <span>Memories <img src="img/couple/marquee/marquee1.webp" alt=""></span>
+                    </div>
+                </div>
+
+		<section id="enquiry" class="footer-con" style="color:#888;">
+			<div class="footer-credits">
+				<div class="container">
+					<div class="row justify-content-center">
+						<div class="col-lg-12 text-center" style="padding-bottom:22px;margin-bottom:18px;border-bottom:1px solid rgba(255,255,255,0.12);">
+							<p style="color:var(--accent);font-size:11px;letter-spacing:3px;text-transform:uppercase;margin:0 0 10px;" data-cfg-text="footer.complimentsLabel">With Best Compliments</p>
+							<p style="font-family:'Sacramento',cursive;font-size:26px;color:#fff;margin:0;line-height:1.4;" data-cfg-text="footer.complimentsName">Sharon & Relatives and Friends</p>
+						</div>
+					</div>
+					<div class="row">
+						<div class="col-lg-6">
+							<p data-cfg-copyright>&copy; 2026 <a href="https://velourainvite.com/" target="_blank" style="color:inherit;text-decoration:none;">Veloura Invite</a>. All rights reserved</p>
+						</div>
+						<div class="col-lg-6">
+							<p data-cfg-powered>Powered by <a href="https://velourainvite.com/" target="_blank">Veloura Invite</a></p>
+						</div>
+					</div>
+					<div class="row justify-content-center" style="margin-top:10px;">
+						<div class="col-lg-12 text-center">
+							<p><a href="https://velourainvite.com/" target="_blank" style="color:inherit;" data-cfg-attr="href:footer.siteUrl" data-cfg-text="footer.createOwn">Create your own wedding invitation at velourainvite.com</a></p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+
+
+
+
+	<!-- Send Wish Modal -->
+	<div class="modal fade" id="sendwish-modal" tabindex="-1" role="dialog" aria-hidden="true">
+		<div class="modal-dialog modal-dialog-centered" role="document">
+			<div class="modal-content sendgreetings-wrap">
+				<div class="modal-body">
+					<button aria-label="Close" type="button" class="close" data-bs-dismiss="modal">
+						<i class="fas fa-times"></i>
+					</button>
+					<h5 data-cfg-text="buttons.sendWish">Send Wish</h5>
+
+					<div id="rsvp-success" style="display:none;text-align:center;padding:16px 0 8px;">
+						<div style="font-size:36px;margin-bottom:8px;">💌</div>
+						<p id="rsvp-success-msg" style="font-size:14px;font-weight:600;margin:0;"></p>
+					</div>
+					<div id="rsvp-error-msg" style="display:none;font-size:13px;color:var(--accent);margin-bottom:10px;text-align:center;"></div>
+
+					<form id="rsvp-form">
+						<input type="text" id="rsvp-name" placeholder="Your Name *" data-cfg-attr="placeholder:forms.namePlaceholder">
+						<span id="err-name" class="rsvp-error"></span>
+						<input type="email" id="rsvp-email" placeholder="Your Email (optional)" data-cfg-attr="placeholder:forms.emailPlaceholder">
+						<textarea id="rsvp-message" cols="30" rows="5" placeholder="Write your heartfelt wishes..." data-cfg-attr="placeholder:forms.wishMessagePlaceholder"></textarea>
+						<span id="err-message" class="rsvp-error"></span>
+						<button type="submit" id="rsvp-btn" aria-label="Submit" class="sendbtn" data-cfg-text="buttons.sendWish">Send Wish</button>
+					</form>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<!-- Invitation Card Custom Overlay (no Bootstrap modal) -->
+	<div id="invitation-card-overlay" style="display:none;position:fixed;inset:0;z-index:1060;background:rgba(0,0,0,0.88);align-items:center;justify-content:center;">
+		<div style="position:relative;max-width:90vw;max-height:90vh;">
+			<button id="invitation-close-btn" style="position:absolute;top:-14px;right:-14px;width:30px;height:30px;border-radius:50%;background:var(--accent);border:none;color:#fff;font-size:14px;cursor:pointer;z-index:1;display:flex;align-items:center;justify-content:center;">
+				<i class="fas fa-times"></i>
+			</button>
+			<img src="img/wedding-invitation.webp" alt="wedding card" style="max-width:100%;max-height:85vh;display:block;border-radius:4px;" data-cfg-attr="src:invitation.cardImage">
+		</div>
+	</div>
+
+<style>
+    .story-readmore {
+        display: inline-block;
+        margin-top: 8px;
+        font-size: 13px;
+        font-weight: 600;
+        color: #c8708a;
+        text-decoration: none;
+        letter-spacing: 0.3px;
+        transition: color 0.2s;
+    }
+    .story-readmore:hover { color: #a0506a; text-decoration: none; }
+    .story-extra { margin-top: 4px; }
+</style>
+
+<script>
+    function toggleStory(btn) {
+        var extra = btn.previousElementSibling;
+        if (extra.style.display === 'none') {
+            extra.style.display = 'block';
+            btn.textContent = 'Read less';
+        } else {
+            extra.style.display = 'none';
+            btn.textContent = 'Read more';
+        }
+    }
+</script>
+
+<!-- Share Modal -->
+<div class="modal fade" id="share-modal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content" style="background:#1a1a1a;border:none;border-radius:16px;overflow:hidden;">
+            <div style="display:flex;align-items:center;justify-content:space-between;padding:16px 20px;border-bottom:1px solid rgba(255,255,255,.08);">
+                <h6 style="color:#fff;margin:0;font-size:15px;font-weight:600;letter-spacing:.5px;" data-cfg-text="share.modalTitle">Share This Invitation</h6>
+                <button type="button" data-bs-dismiss="modal" aria-label="Close" style="background:rgba(255,255,255,.1);border:none;color:#fff;width:30px;height:30px;border-radius:50%;font-size:14px;cursor:pointer;display:flex;align-items:center;justify-content:center;">&times;</button>
+            </div>
+            <div style="padding:24px 20px;">
+                <div style="display:flex;justify-content:center;gap:20px;flex-wrap:wrap;margin-bottom:24px;">
+                    <!-- WhatsApp -->
+                    <a id="share-whatsapp" href="#" target="_blank" style="display:flex;flex-direction:column;align-items:center;gap:8px;text-decoration:none;">
+                        <span style="width:56px;height:56px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;color:#fff;"><i class="fab fa-whatsapp"></i></span>
+                        <span style="color:rgba(255,255,255,.7);font-size:12px;">WhatsApp</span>
+                    </a>
+                    <!-- Facebook -->
+                    <a id="share-facebook" href="#" target="_blank" style="display:flex;flex-direction:column;align-items:center;gap:8px;text-decoration:none;">
+                        <span style="width:56px;height:56px;background:#1877F2;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;color:#fff;"><i class="fab fa-facebook-f"></i></span>
+                        <span style="color:rgba(255,255,255,.7);font-size:12px;">Facebook</span>
+                    </a>
+                    <!-- X / Twitter -->
+                    <a id="share-twitter" href="#" target="_blank" style="display:flex;flex-direction:column;align-items:center;gap:8px;text-decoration:none;">
+                        <span style="width:56px;height:56px;background:#000;border:1.5px solid rgba(255,255,255,.2);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:22px;color:#fff;"><i class="fab fa-x-twitter"></i></span>
+                        <span style="color:rgba(255,255,255,.7);font-size:12px;">X / Twitter</span>
+                    </a>
+                    <!-- Telegram -->
+                    <a id="share-telegram" href="#" target="_blank" style="display:flex;flex-direction:column;align-items:center;gap:8px;text-decoration:none;">
+                        <span style="width:56px;height:56px;background:#229ED9;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:24px;color:#fff;"><i class="fab fa-telegram-plane"></i></span>
+                        <span style="color:rgba(255,255,255,.7);font-size:12px;">Telegram</span>
+                    </a>
+                </div>
+                <!-- Copy link -->
+                <div style="display:flex;gap:8px;align-items:center;">
+                    <input id="share-link-input" type="text" readonly style="flex:1;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);border-radius:8px;padding:10px 12px;color:#fff;font-size:13px;outline:none;">
+                    <button id="share-copy-btn" onclick="var inp=document.getElementById('share-link-input');navigator.clipboard.writeText(inp.value).then(function(){var b=document.getElementById('share-copy-btn');b.textContent=window.INVITATION_TEXT('buttons.copied','Copied!');setTimeout(function(){b.textContent=window.INVITATION_TEXT('buttons.copy','Copy');},2000);});" style="background:var(--accent);border:none;color:#fff;padding:10px 16px;border-radius:8px;font-size:13px;font-weight:600;cursor:pointer;white-space:nowrap;" data-cfg-text="buttons.copy">Copy</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<script>
+    document.getElementById('share-modal').addEventListener('show.bs.modal', function () {
+        var url = window.location.href;
+        var text = window.INVITATION_TEXT('share.modalText', 'You are lovingly invited to the wedding of Jyothiraj & Ragil on 20 Dec 2026!');
+        document.getElementById('share-link-input').value = url;
+        document.getElementById('share-whatsapp').href = 'https://wa.me/?text=' + encodeURIComponent(text + ' ' + url);
+        document.getElementById('share-facebook').href = 'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(url);
+        document.getElementById('share-twitter').href = 'https://twitter.com/intent/tweet?text=' + encodeURIComponent(text) + '&url=' + encodeURIComponent(url);
+        document.getElementById('share-telegram').href = 'https://t.me/share/url?url=' + encodeURIComponent(url) + '&text=' + encodeURIComponent(text);
+    });
+</script>
+
+<style>
+    @keyframes liveBlink {
+        0%, 100% { opacity: 1; }
+        50%       { opacity: 0.2; }
+    }
+    .rsvp-error {
+        display: block;
+        font-size: 12px;
+        color: #fca5a5;
+        margin: -8px 0 10px;
+    }
+</style>
+
+<script>
+    /* -- Send Greetings form -- */
+    (function () {
+        var form       = document.getElementById('wish-form');
+        var btn        = document.getElementById('wish-btn');
+        var successBox = document.getElementById('wish-success');
+        var successMsg = document.getElementById('wish-success-msg');
+        var errorBox   = document.getElementById('wish-error');
+
+        if (!form) return;
+
+        // Reset modal state when it closes
+        var modal = document.getElementById('greetings-modal');
+        if (modal) {
+            modal.addEventListener('hidden.bs.modal', function () {
+                form.reset();
+                form.style.display = '';
+                successBox.style.display = 'none';
+                errorBox.style.display = 'none';
+                btn.disabled = true;
+                btn.textContent = window.INVITATION_TEXT('buttons.sendGreeting', 'Send Greeting');
+            });
+        }
+
+        form.addEventListener('submit', function (e) {
+            e.preventDefault();
+            errorBox.style.display = 'none';
+
+            var name    = document.getElementById('wish-name').value.trim();
+            var email   = document.getElementById('wish-email').value.trim();
+            var message = document.getElementById('wish-message').value.trim();
+
+            if (!name) { errorBox.textContent = 'Please enter your name.'; errorBox.style.display = 'block'; return; }
+            if (!message) { errorBox.textContent = 'Please write a message.'; errorBox.style.display = 'block'; return; }
+
+            btn.disabled = true;
+            btn.textContent = 'Sending...';
+
+            fetch('/api/send-wishes', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+                body: JSON.stringify({ name: name, email: email || null, message: message, invitation_id: window.INVITATION_TEXT('invitation.id', 360) })
+            })
+            .then(function (res) { return res.json(); })
+            .then(function (data) {
+                if (data.status) {
+                    form.style.display = 'none';
+                    successMsg.textContent = data.message;
+                    successBox.style.display = 'block';
+                } else {
+                    errorBox.textContent = data.message || 'Something went wrong. Please try again.';
+                    errorBox.style.display = 'block';
+                    btn.disabled = false;
+                    btn.textContent = window.INVITATION_TEXT('buttons.sendGreeting', 'Send Greeting');
+                }
+            })
+            .catch(function () {
+                errorBox.textContent = 'Network error. Please try again.';
+                errorBox.style.display = 'block';
+                btn.disabled = false;
+                btn.textContent = window.INVITATION_TEXT('buttons.sendGreeting', 'Send Greeting');
+            });
+        });
+    })();
+
+    /* ── Send Wish form ── */
+    (function () {
+        var form       = document.getElementById('rsvp-form');
+        var btn        = document.getElementById('rsvp-btn');
+        var successBox = document.getElementById('rsvp-success');
+        var successMsg = document.getElementById('rsvp-success-msg');
+        var errorMsg   = document.getElementById('rsvp-error-msg');
+
+        if (!form) return;
+
+        var modal = document.getElementById('sendwish-modal');
+        if (modal) {
+            modal.addEventListener('hidden.bs.modal', function () {
+                form.reset();
+                form.style.display = '';
+                successBox.style.display = 'none';
+                errorMsg.style.display = 'none';
+                document.getElementById('err-name').textContent = '';
+                document.getElementById('err-message').textContent = '';
+                btn.disabled = false;
+                btn.textContent = window.INVITATION_TEXT('buttons.sendWish', 'Send Wish');
+            });
+        }
+
+        form.addEventListener('submit', function (e) {
+            e.preventDefault();
+
+            document.getElementById('err-name').textContent = '';
+            document.getElementById('err-message').textContent = '';
+            errorMsg.style.display = 'none';
+
+            var name    = document.getElementById('rsvp-name').value.trim();
+            var message = document.getElementById('rsvp-message').value.trim();
+            var email   = document.getElementById('rsvp-email').value.trim();
+            var valid   = true;
+
+            if (!name) {
+                document.getElementById('err-name').textContent = 'Name is required.';
+                valid = false;
+            }
+            if (!message) {
+                document.getElementById('err-message').textContent = 'Message is required.';
+                valid = false;
+            }
+            if (!valid) return;
+
+            btn.disabled = true;
+            btn.textContent = 'Sending…';
+
+            fetch('/api/send-wishes', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+                body: JSON.stringify({ name: name, email: email || null, message: message, invitation_id: window.INVITATION_TEXT('invitation.id', 360) })
+            })
+            .then(function (res) { return res.json(); })
+            .then(function (data) {
+                if (data.status) {
+                    form.style.display = 'none';
+                    successMsg.textContent = data.message;
+                    successBox.style.display = 'block';
+                } else {
+                    errorMsg.textContent = data.message || 'Something went wrong. Please try again.';
+                    errorMsg.style.display = 'block';
+                    btn.disabled = false;
+                    btn.textContent = window.INVITATION_TEXT('buttons.sendWish', 'Send Wish');
+                }
+            })
+            .catch(function () {
+                errorMsg.textContent = 'Network error. Please try again.';
+                errorMsg.style.display = 'block';
+                btn.disabled = false;
+                btn.textContent = window.INVITATION_TEXT('buttons.sendWish', 'Send Wish');
+            });
+        });
+    })();
+</script>
+
+<script>
+    (function () {
+        var invCard = document.getElementById('invitation-card-overlay');
+        var mainOverlay = document.getElementById('invite-overlay');
+
+        /* Reset to initial state on every page show, including BFCache restores */
+        window.addEventListener('pageshow', function () {
+            invCard.style.display = 'none';
+            mainOverlay.style.display = 'flex';
+            mainOverlay.style.opacity = '1';
+            mainOverlay.style.transform = 'none';
+        });
+
+        function openCard() { invCard.style.display = 'flex'; }
+        function closeCard() { invCard.style.display = 'none'; }
+
+        document.getElementById('overlay-view-btn').addEventListener('click', function (e) {
+            var viewBtn = e.currentTarget;
+            if (viewBtn.disabled) return;
+            viewBtn.disabled = true;
+
+            var audio = document.getElementById('bg-music');
+            if (audio && audio.paused) {
+                audio.play().then(function () {
+                    var vol = document.getElementById('volume');
+                    if (vol) vol.classList.replace('fa-volume-up', 'fa-volume-mute');
+                }).catch(function () {});
+            }
+
+            /* Fade + zoom the overlay out, then reveal the invitation underneath */
+            mainOverlay.style.opacity = '0';
+            mainOverlay.style.transform = 'scale(1.06)';
+            mainOverlay.addEventListener('transitionend', function onEnd(ev) {
+                if (ev.propertyName !== 'opacity') return;
+                mainOverlay.removeEventListener('transitionend', onEnd);
+                mainOverlay.style.display = 'none';
+            });
+        });
+
+        document.getElementById('invitation-open-btn').addEventListener('click', function (e) {
+            e.preventDefault();
+            openCard();
+        });
+
+        document.getElementById('invitation-close-btn').addEventListener('click', closeCard);
+
+        invCard.addEventListener('click', function (e) {
+            if (e.target === invCard) closeCard();
+        });
+    })();
+</script>
+
+</body>
