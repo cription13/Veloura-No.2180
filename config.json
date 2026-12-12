@@ -7,7 +7,7 @@
     "ogType": "website",
     "ogTitle": "Jyothiraj Weds Ragil",
     "ogDescription": "You are lovingly invited to join us on our special day | Wedding: 20 Dec 2026, 10:50 AM - 11:30 AM",
-    "ogImage": "https://velourainvite.com/i/jyothiraj-ragil-wedding/img/wedding-invitation.webp",
+    "ogImage": "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/wedding-invitation.webp",
     "ogImageWidth": "1066",
     "ogImageHeight": "1600",
     "ogUrl": "https://velourainvite.com/i/jyothiraj-ragil-wedding",
@@ -15,7 +15,7 @@
     "twitterCard": "summary_large_image",
     "twitterTitle": "Jyothiraj Weds Ragil",
     "twitterDescription": "You are lovingly invited to join us on our special day | Wedding: 20 Dec 2026, 10:50 AM - 11:30 AM",
-    "twitterImage": "https://velourainvite.com/i/jyothiraj-ragil-wedding/img/wedding-invitation.webp"
+    "twitterImage": "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/wedding-invitation.webp"
   },
   "theme": {
     "accent": "#e01f34",
@@ -25,7 +25,7 @@
     "accentSoftRgb": "220,38,38"
   },
   "couple": {
-    "logo": "img/couplelogo.webp",
+    "logo": "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couplelogo.webp",
     "logoAlt": "Ragil & Jyothiraj",
     "names": "Ragil & Jyothiraj",
     "heroSubtitle": "we are getting married",
@@ -33,7 +33,7 @@
       "name": "Jyothiraj",
       "fullName": "Jyothiraj",
       "role": "Bride",
-      "photo": "img/couple/bride.webp",
+      "photo": "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/bride.webp",
       "photoAlt": "Jyothiraj",
       "family": "Beloved daughter of Late Mr. Rajan & Mrs. Rajani, \"Machini Veettil\", Alakode, Poovachal."
     },
@@ -41,26 +41,26 @@
       "name": "Ragil A",
       "fullName": "Ragil A",
       "role": "Groom",
-      "photo": "img/couple/groom.webp",
+      "photo": "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/groom.webp",
       "photoAlt": "Ragil",
       "family": "Beloved son of Mr. Ramesan M.K & Mrs. Reena A, \"Kalathil House\", Eruvatti."
     },
     "marquee": [
       {
         "text": "Wedding Celebration",
-        "image": "img/couple/marquee/marquee1.webp"
+        "image": "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/marquee/marquee1.webp"
       },
       {
         "text": "Joyful Union",
-        "image": "img/couple/marquee/marquee2.webp"
+        "image": "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/marquee/marquee2.webp"
       },
       {
         "text": "Jyothiraj  <font>&hearts;</font>  Ragil",
-        "image": "img/couple/marquee/marquee1.webp"
+        "image": "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/marquee/marquee1.webp"
       },
       {
         "text": "With Love & Blessings",
-        "image": "img/couple/marquee/marquee2.webp"
+        "image": "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/marquee/marquee2.webp"
       }
     ]
   },
@@ -77,7 +77,7 @@
     "time": "10:50"
   },
   "overlay": {
-    "backgroundImage": "img/couple/gallery2.webp",
+    "backgroundImage": "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/gallery2.webp",
     "heading": "You Are Invited",
     "eventLabel": "Wedding Ceremony",
     "dateText": "Sunday, 20 Dec 2026",
@@ -88,11 +88,11 @@
   "hero": {
     "slides": [
       {
-        "src": "img/couple/gallery1.webp",
+        "src": "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/gallery1.webp",
         "alt": "Save Date"
       },
       {
-        "src": "img/couple/gallery7.webp",
+        "src": "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/gallery7.webp",
         "alt": "Save Date"
       }
     ]
@@ -123,7 +123,7 @@
     {
       "id": "feast",
       "title": "Snehavirunnu (Pre-Wedding Feast)",
-      "image": "img/event-feast.webp",
+      "image": "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/event-feast.webp",
       "imageAlt": "Pre-wedding feast",
       "dateText": "Saturday, 19 Dec 2026 (the day before the wedding)",
       "venueLines": [
@@ -138,7 +138,7 @@
     {
       "id": "wedding",
       "title": "Wedding Ceremony",
-      "image": "img/event-wedding.webp",
+      "image": "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/event-wedding.webp",
       "imageAlt": "Wedding Ceremony",
       "dateText": "Sunday, 20 Dec 2026, 10:50 AM - 11:30 AM",
       "venueLines": [
@@ -169,14 +169,21 @@
   "gallery": {
     "alt": "Save Date",
     "images": [
-      "img/couple/gallery1.webp",
-      "img/couple/gallery2.webp",
-      "img/couple/gallery3.webp",
-      "img/couple/gallery4.webp",
-      "img/couple/gallery5.webp",
-      "img/couple/gallery6.webp",
-      "img/couple/gallery7.webp",
-      "img/couple/gallery8.webp"
+      "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/gallery1.webp",
+      "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/gallery2.webp",
+      "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/gallery3.webp",
+      "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/gallery4.webp",
+      "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/gallery5.webp",
+      "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/gallery6.webp",
+      "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/gallery7.webp",
+      "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/gallery8.webp",
+      "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/gallery9.webp",
+      "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/gallery10.webp",
+      "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/gallery11.webp",
+      "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/gallery12.webp",
+      "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/gallery13.webp",
+      "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/gallery14.webp",
+      "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/gallery15.webp"
     ]
   },
   "video": {
@@ -195,23 +202,23 @@
     "marquee": [
       {
         "text": "Wedding",
-        "image": "img/couple/marquee/marquee1.webp"
+        "image": "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/marquee/marquee1.webp"
       },
       {
         "text": "Love",
-        "image": "img/couple/marquee/marquee2.webp"
+        "image": "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/marquee/marquee2.webp"
       },
       {
         "text": "Happiness",
-        "image": "img/couple/marquee/marquee1.webp"
+        "image": "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/marquee/marquee1.webp"
       },
       {
         "text": "Forever",
-        "image": "img/couple/marquee/marquee2.webp"
+        "image": "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/marquee/marquee2.webp"
       },
       {
         "text": "Memories",
-        "image": "img/couple/marquee/marquee1.webp"
+        "image": "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/marquee/marquee1.webp"
       }
     ],
     "complimentsLabel": "With Best Compliments",
@@ -247,8 +254,8 @@
     "liveStreaming": "Live Streaming"
   },
   "icons": {
-    "invitationCard": "img/invitation-card.webp",
-    "sendGreetings": "img/send-greetings-icon.webp",
+    "invitationCard": "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/invitation-card.webp",
+    "sendGreetings": "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/send-greetings-icon.webp",
     "share": "img/share-icon.svg",
     "invitationCardLabel": "Invitation Card",
     "sendGreetingsLabel": "Send Greetings",
@@ -256,6 +263,6 @@
   },
   "invitation": {
     "id": 360,
-    "cardImage": "img/wedding-invitation.webp"
+    "cardImage": "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/wedding-invitation.webp"
   }
 }

@@ -92,7 +92,7 @@ body.theme-eight {
     --heading-font: 'Monallesia Script', cursive, sans-serif;;
     --headingColor: #0d0d0d;
     --textcolor: #1a1a1a;
-    --BackgroundImage: url(../img/couple/gallery2.webp);
+    --BackgroundImage: url(https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/gallery2.webp);
     --BackgroundColor: #fff5f5;
     background: var(--BackgroundColor);
     overflow-x: hidden;
@@ -396,7 +396,7 @@ body.theme-eight::before {
 }
 
 .theme-eight .banner-wrapper .mouse-icon:hover {
-    background: url(../img/mouse-icon-red.svg) no-repeat
+    background: url(https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/mouse-icon-red.svg) no-repeat
 }
 
 @keyframes mouse-animation {
@@ -665,7 +665,7 @@ body.theme-eight::before {
 .theme-eight .happycouples-wrapper .col-xl-4 .happycouple-pic span {
     width: 240px;
     height: 250px;
-    background: url(../img/savedate-logo.html) center/120px 120px no-repeat #fddfb7;
+    background: url(https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/savedate-logo.html) center/120px 120px no-repeat #fddfb7;
     border-radius: 10px;
     display: inline-block;
     position: relative;
@@ -851,7 +851,7 @@ body.theme-eight::before {
 .theme-eight .location-image-con {
     width: 100%;
     height: 260px;
-    background: url(../img/savedate-logo.html) center center/120px 120px no-repeat #fddfb7;
+    background: url(https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/savedate-logo.html) center center/120px 120px no-repeat #fddfb7;
     display: inline-block;
     position: relative;
     overflow: hidden;
@@ -1053,7 +1053,7 @@ body.theme-eight::before {
 .theme-eight .warmregards-con span {
     width: 140px;
     height: 140px;
-    background: url("../img/savedate-logo.html") center center/80px 80px no-repeat #fddfb7;
+    background: url("https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/savedate-logo.html") center center/80px 80px no-repeat #fddfb7;
     border-radius: 50%;
     display: inline-block;
     position: relative;
@@ -1201,7 +1201,7 @@ body.theme-eight::before {
     left: 0px;
     top: -20px;
     content: '';
-    background: url(../img/repeat-curve.svg) repeat-x;
+    background: url(https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/repeat-curve.svg) repeat-x;
     filter: brightness(0);
 }
 
@@ -1229,7 +1229,7 @@ body.theme-eight::before {
 .theme-eight .footer-logo {
     width: 150px;
     height: 145px;
-    background: url(../img/savedate-logo.html) no-repeat;
+    background: url(https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/savedate-logo.html) no-repeat;
     float: left;
     left: 50%;
     margin-left: -75px;
@@ -2667,7 +2667,7 @@ body.theme-eight::before {
 .theme-eight .location-imagediv {
     width: 280px;
     height: 200px;
-    background: url(../img/savedate-logo.html) center center / 120px 120px no-repeat #fddfb7;
+    background: url(https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/savedate-logo.html) center center / 120px 120px no-repeat #fddfb7;
     display: inline-block;
     position: relative;
     overflow: hidden;
@@ -3679,7 +3679,7 @@ body.theme-eight::before {
     transform: translate(-50%, -50%);
     z-index: 2;
     background: none;
-    background: url(../img/seal.webp) no-repeat;
+    background: url(https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/seal.webp) no-repeat;
     background-size: 100%;
     border: none;
     outline: none;
@@ -3711,7 +3711,7 @@ body.theme-eight::before {
     left: 90px;
     bottom: -60px;
     content: '';
-    background: url(../img/taptoenter.webp) no-repeat;
+    background: url(https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/taptoenter.webp) no-repeat;
     animation:bounceTap 1.6s infinite;
 }
 
@@ -3742,7 +3742,7 @@ body.theme-eight::before {
     bottom: 0px;
     width: 22px;
     height: 27px;
-    background: url(../img/scroll-icon.webp) no-repeat;
+    background: url(https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/scroll-icon.webp) no-repeat;
     animation: mouse-animations 1.5s infinite alternate;
     content: '';
 }
@@ -3818,7 +3818,7 @@ body.theme-eight::before {
     top: -20px;
     z-index: 100;
     content: '';
-    background: url(../img/propic-circle.webp) no-repeat;
+    background: url(https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/propic-circle.webp) no-repeat;
     background-size: 100% 100%;
     animation: wobbleMove 5s ease-in-out infinite;
 }
@@ -4026,7 +4026,7 @@ body.theme-eight::before {
     left: 0px;
     top: -20px;
     content: '';
-    background: url(../img/repeat-curve2.svg) repeat-x;
+    background: url(https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/repeat-curve2.svg) repeat-x;
 }
 
 .bigday-wrapper::after {
@@ -4036,7 +4036,7 @@ body.theme-eight::before {
     left: 0px;
     bottom: -20px;
     content: '';
-    background: url(../img/repeat-curve2.svg) repeat-x;
+    background: url(https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/repeat-curve2.svg) repeat-x;
     transform: rotateX(180deg);
 }
 
@@ -4153,7 +4153,7 @@ body.theme-eight::before {
     left: 0px;
     bottom: -20px;
     content: '';
-    background: url(../img/repeat-curve3.svg) repeat-x;
+    background: url(https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/repeat-curve3.svg) repeat-x;
     transform: rotateX(180deg);
 }
 
@@ -4189,7 +4189,7 @@ body.theme-eight::before {
     position: absolute;
     top: 6px;
     right: -5px;
-    background: url(../img/seperateline.webp) no-repeat;
+    background: url(https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/seperateline.webp) no-repeat;
     content: '';
     opacity: 0.2;
 }
@@ -4294,7 +4294,7 @@ body.theme-eight::before {
 
 .rsvp-section-con .row.rsvp-bg{
     position: relative;
-    background: url(../img/rsvp-text.svg) no-repeat;
+    background: url(https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/rsvp-text.svg) no-repeat;
     background-size: auto 400px;
 }
 
