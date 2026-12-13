@@ -134,12 +134,13 @@
       "imageAlt": "Pre-wedding feast",
       "dateText": "Saturday, 19 Dec 2026 (the day before the wedding)",
       "venueLines": [
-        "Kalathil House, Eruvatti"
+        "St. Mary's Forane Church Auditorium,",
+        "Alakode"
       ],
       "phones": [
         "+91 99469 52846"
       ],
-      "mapUrl": "https://share.google/4G0kBXSmBaNZjC9y8",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=St+Mary%27s+Forane+Church+Auditorium+Alakode",
       "mapLabel": "View Location"
     },
     {
@@ -149,13 +150,12 @@
       "imageAlt": "Wedding Ceremony",
       "dateText": "Sunday, 20 Dec 2026, 10:50 AM - 11:30 AM",
       "venueLines": [
-        "St. Mary's Forane Church Auditorium,",
-        "Alakode"
+        "Kalathil House, Eruvatti"
       ],
       "phones": [
         "+91 99469 52846"
       ],
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=St+Mary%27s+Forane+Church+Auditorium+Alakode",
+      "mapUrl": "https://share.google/4G0kBXSmBaNZjC9y8",
       "mapLabel": "View Location"
     }
   ],
