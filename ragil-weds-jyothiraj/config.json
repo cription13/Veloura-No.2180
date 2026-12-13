@@ -1,0 +1,275 @@
+{
+  "_readme": "Single source of truth for everything editable on the invitation page. Edit a value, save, reload. The page falls back to the values baked into index.html if this file is missing or invalid. Paths are relative to this folder.",
+  "site": {
+    "title": "Jyothiraj Weds Ragil | Wedding Invitation",
+    "description": "You are lovingly invited to the wedding of Jyothiraj & Ragil A on Sunday, 20 Dec 2026 at St. Mary's Forane Church Auditorium, Alakode.",
+    "keywords": "Jyothiraj, Ragil, wedding, invitation, wedding invitation, Alakode, Veloura Invite",
+    "ogType": "website",
+    "ogTitle": "Jyothiraj Weds Ragil",
+    "ogDescription": "You are lovingly invited to join us on our special day | Wedding: 20 Dec 2026, 10:50 AM - 11:30 AM",
+    "ogImage": "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/og-preview.jpg",
+    "ogUrl": "https://velourainvite.com/i/jyothiraj-ragil-wedding",
+    "ogSiteName": "Veloura Invite",
+    "fbAppId": "123456789012345",
+    "twitterCard": "summary_large_image",
+    "twitterTitle": "Jyothiraj Weds Ragil",
+    "twitterDescription": "You are lovingly invited to join us on our special day | Wedding: 20 Dec 2026, 10:50 AM - 11:30 AM",
+    "twitterImage": "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/og-preview.jpg"
+  },
+  "theme": {
+    "accent": "#e01f34",
+    "accentRgb": "224,31,52",
+    "accentHover": "#ff2d45",
+    "accentDeepRgb": "207,10,10",
+    "accentSoftRgb": "220,38,38"
+  },
+  "couple": {
+    "logo": "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couplelogo.webp",
+    "logoAlt": "Ragil & Jyothiraj",
+    "names": "Ragil & Jyothiraj",
+    "heroSubtitle": "we are getting married",
+    "bride": {
+      "name": "Jyothiraj",
+      "fullName": "Jyothiraj",
+      "role": "Bride",
+      "photo": "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/bride.webp",
+      "photoAlt": "Jyothiraj",
+      "family": "Beloved daughter of Late Mr. Rajan & Mrs. Rajani, \"Machini Veettil\", Alakode, Poovachal."
+    },
+    "groom": {
+      "name": "Ragil A",
+      "fullName": "Ragil A",
+      "role": "Groom",
+      "photo": "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/groom.webp",
+      "photoAlt": "Ragil",
+      "family": "Beloved son of Mr. Ramesan M.K & Mrs. Reena A, \"Kalathil House\", Eruvatti."
+    },
+    "marquee": [
+      {
+        "text": "Wedding Celebration",
+        "image": "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/marquee/marquee1.webp"
+      },
+      {
+        "text": "Joyful Union",
+        "image": "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/marquee/marquee2.webp"
+      },
+      {
+        "text": "Jyothiraj  <font>&hearts;</font>  Ragil",
+        "image": "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/marquee/marquee1.webp"
+      },
+      {
+        "text": "With Love & Blessings",
+        "image": "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/marquee/marquee2.webp"
+      }
+    ]
+  },
+  "countdown": {
+    "month": "12",
+    "day": "20",
+    "year": "2026",
+    "labels": {
+      "days": "Days",
+      "hours": "Hours",
+      "minutes": "Minutes",
+      "seconds": "Seconds"
+    },
+    "time": "10:50"
+  },
+  "overlay": {
+    "backgroundImage": "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/gallery2.webp",
+    "heading": "You Are Invited",
+    "eventLabel": "Wedding Ceremony",
+    "dateText": "Sunday, 20 Dec 2026",
+    "timeText": "10:50 AM – 11:30 AM",
+    "venueHtml": "St. Mary's Forane Church Auditorium<br>Alakode",
+    "buttonText": "View Invitation"
+  },
+  "hero": {
+    "slides": [
+      {
+        "src": "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/gallery1.webp",
+        "alt": "Save Date"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/gallery7.webp",
+        "alt": "Save Date"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/b1.webp",
+        "alt": "Background 1"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/b2.webp",
+        "alt": "Background 2"
+      }
+    ]
+  },
+  "sections": {
+    "couples": {
+      "eyebrow": "happy couples",
+      "heading": "Moments of Love"
+    },
+    "events": {
+      "eyebrow": "when & where",
+      "heading": "The Big Day"
+    },
+    "greetings": {
+      "eyebrow": "greetings",
+      "heading": "Love & Blessings"
+    },
+    "gallery": {
+      "eyebrow": "Gallery",
+      "heading": "Our Moments"
+    },
+    "videos": {
+      "eyebrow": "our videos",
+      "heading": "Our Highlights"
+    }
+  },
+  "events": [
+    {
+      "id": "feast",
+      "title": "Snehavirunnu (Pre-Wedding Feast)",
+      "image": "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/event-feast.webp",
+      "imageAlt": "Pre-wedding feast",
+      "dateText": "Saturday, 19 Dec 2026 (the day before the wedding)",
+      "venueLines": [
+        "Kalathil House, Eruvatti"
+      ],
+      "phones": [
+        "+91 99469 52846"
+      ],
+      "mapUrl": "https://share.google/4G0kBXSmBaNZjC9y8",
+      "mapLabel": "View Location"
+    },
+    {
+      "id": "wedding",
+      "title": "Wedding Ceremony",
+      "image": "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/event-wedding.webp",
+      "imageAlt": "Wedding Ceremony",
+      "dateText": "Sunday, 20 Dec 2026, 10:50 AM - 11:30 AM",
+      "venueLines": [
+        "St. Mary's Forane Church Auditorium,",
+        "Alakode"
+      ],
+      "phones": [
+        "+91 99469 52846"
+      ],
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=St+Mary%27s+Forane+Church+Auditorium+Alakode",
+      "mapLabel": "View Location"
+    }
+  ],
+  "calendar": {
+    "buttonLabel": "Add to Calendar",
+    "googleLabel": "Google Calendar",
+    "icsLabel": "Apple / Outlook (.ics)",
+    "title": "Jyothiraj & Ragil – Wedding Ceremony",
+    "start": "20261220T105000",
+    "end": "20261220T113000",
+    "timezone": "Asia/Kolkata",
+    "location": "St. Mary's Forane Church Auditorium, Alakode",
+    "description": "You are cordially invited to the wedding of Jyothiraj & Ragil A\n10:50 AM – 11:30 AM",
+    "uid": "wedding-jyothiraj-ragil-2026@velourainvite",
+    "prodId": "-//VelouraInvite//Wedding//EN",
+    "fileName": "jyothiraj-ragil-wedding.ics"
+  },
+  "gallery": {
+    "alt": "Our Moments",
+    "images": [
+      "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/gallery1.webp",
+      "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/gallery2.webp",
+      "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/gallery3.webp",
+      "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/gallery4.webp",
+      "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/gallery5.webp",
+      "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/gallery6.webp",
+      "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/gallery7.webp",
+      "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/gallery8.webp",
+      "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/gallery9.webp",
+      "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/gallery10.webp",
+      "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/gallery11.webp",
+      "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/gallery12.webp",
+      "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/gallery13.webp",
+      "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/gallery14.webp",
+      "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/gallery15.webp"
+    ]
+  },
+  "video": {
+    "embedUrl": "https://player.vimeo.com/video/1219950934?badge=0&autopause=0&player_id=0&app_id=58479",
+    "title": "Jyothiraj & Ragil Save The Date Video"
+  },
+  "music": {
+    "src": "song/love-wedding.mp3"
+  },
+  "share": {
+    "whatsappMessage": "💍 *Jyothiraj Weds Ragil* 💍\n\n You are lovingly invited to join us on our special day.\n\n🥂 *Snehavirunnu:*\n📅 Saturday, 19 Dec 2026\n📍 Kalathil House, Eruvatti\n\n🎊 *Wedding:*\n📅 Sunday, 20 Dec 2026\n🕙 10.50 AM to 11.30 AM\n📍 St. Mary's Forane Church Auditorium, Alakode\n\n🔗 *View Invitation:*\n{url}\n\n💐 With love & gratitude",
+    "modalTitle": "Share This Invitation",
+    "modalText": "You are lovingly invited to the wedding of Jyothiraj & Ragil on 20 Dec 2026!"
+  },
+  "footer": {
+    "marquee": [
+      {
+        "text": "Wedding",
+        "image": "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/marquee/marquee1.webp"
+      },
+      {
+        "text": "Love",
+        "image": "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/marquee/marquee2.webp"
+      },
+      {
+        "text": "Happiness",
+        "image": "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/marquee/marquee1.webp"
+      },
+      {
+        "text": "Forever",
+        "image": "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/marquee/marquee2.webp"
+      },
+      {
+        "text": "Memories",
+        "image": "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/couple/marquee/marquee1.webp"
+      }
+    ],
+    "complimentsLabel": "With Best Compliments",
+    "complimentsName": "Sharon & Relatives and Friends",
+    "copyrightYear": "2026",
+    "rights": "All rights reserved",
+    "siteName": "Veloura Invite",
+    "siteUrl": "https://velourainvite.netlify.app/",
+    "poweredBy": "Powered by",
+    "createOwn": "Create your own wedding invitation at velourainvite.com"
+  },
+  "buttons": {
+    "sendWish": "Send Wish",
+    "sendGreetings": "Send Greetings",
+    "sendGreeting": "Send Greeting",
+    "copy": "Copy",
+    "copied": "Copied!"
+  },
+  "forms": {
+    "namePlaceholder": "Your Name *",
+    "emailPlaceholder": "Your Email (optional)",
+    "greetingsMessagePlaceholder": "Write your heartfelt message...",
+    "wishMessagePlaceholder": "Write your heartfelt wishes..."
+  },
+  "nav": {
+    "home": "Home",
+    "happyCouples": "Happy Couples",
+    "whenAndWhere": "When & Where",
+    "greetings": "Greetings",
+    "gallery": "Gallery",
+    "video": "Video",
+    "sendWish": "Send Wish",
+    "liveStreaming": "Live Streaming"
+  },
+  "icons": {
+    "invitationCard": "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/invitation-card.webp",
+    "sendGreetings": "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/send-greetings-icon.webp",
+    "share": "img/share-icon.svg",
+    "invitationCardLabel": "Invitation Card",
+    "sendGreetingsLabel": "Send Greetings",
+    "shareLabel": "Share"
+  },
+  "invitation": {
+    "id": 360,
+    "cardImage": "https://raw.githubusercontent.com/cription13/Veloura-No.2180/refs/heads/main/img/wedding-invitation.webp"
+  }
+}
