@@ -3262,6 +3262,15 @@ body.theme-eight::before {
 
 .banner-carousel{
     position: relative;
+    background-color: var(--ButtonColor);
+}
+
+.banner-carousel .carousel-inner {
+    background-color: var(--ButtonColor);
+}
+
+.banner-carousel .carousel-item {
+    background-color: var(--ButtonColor);
 }
 
 .fakeweddings{
